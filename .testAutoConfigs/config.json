@@ -1,0 +1,8 @@
+{
+  "testEnvironment": "UAT",
+  "executionMode": "HEADED",
+  "browser": "CHROME",
+  "engine": "PLAYWRIGHT",
+  "defaultTimeout": "10000",
+  "navigationTimeout": "10000"
+}

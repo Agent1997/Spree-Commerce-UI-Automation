@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Spree Web Test Suite">
+
+    <test name="Spree Web Demo Test">
+        <classes>
+            <class name="com.agent199.qa.automation.spree.web.SpreeWebTest"/>
+        </classes>
+    </test>
+
+</suite>
